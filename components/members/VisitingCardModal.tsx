@@ -400,7 +400,7 @@ export default function VisitingCardModal({
                       {/* VORTEX TECHNOLOGY PARTNER */}
                       <div className="relative flex h-full min-w-0 flex-col items-center justify-center gap-[3%] before:absolute before:bottom-[20%] before:left-0 before:top-[20%] before:w-px before:bg-[#d3dced]">
                         <span className="text-center text-[2cqi] font-semibold italic leading-none text-[#102b61]">
-                          Technology Partner
+                          Powered By
                         </span>
 
                         {/* eslint-disable-next-line @next/next/no-img-element */}

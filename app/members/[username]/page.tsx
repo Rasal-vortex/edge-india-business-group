@@ -123,7 +123,6 @@ export default async function MemberProfilePage({
                   </p>
                 </div>
               </section>
-
             </div>
           </div>
           <footer className="grid grid-cols-[7fr_3fr] border-t border-slate-200 bg-white px-4 py-4 sm:px-8">
@@ -140,7 +139,7 @@ export default async function MemberProfilePage({
             </div>
             <div className="flex min-w-0 flex-col items-center justify-center gap-1 border-l border-slate-200">
               <span className="text-center text-xs font-semibold italic text-[#102b61]">
-                Technology Partner
+                Powered By
               </span>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
